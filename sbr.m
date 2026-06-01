@@ -82,8 +82,8 @@ function SBR = sbr(Xtrain, Ytrain, pre_Xtrain, pre_Ytrain, num_clusters, s)
             end
 	        beta = ( M - sum(gamma) + 2*c ) / ( ED + 2*d );
         end
-        A_VIBR.w = mn;
-        A_VIBR.L = L;
+        SBR.w = mn;
+        SBR.L = L;
 end
 
     
